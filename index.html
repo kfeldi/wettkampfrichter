@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampfrichter-Quiz Schwimmen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf">
+    <div class="kopf-inhalt">
+      <span class="welle" aria-hidden="true">≋</span>
+      <div>
+        <h1>Kampfrichter-Quiz</h1>
+        <p>Wettkampfrichter-Ausbildung Schwimmen</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Startseite -->
+    <section id="start" class="ansicht">
+      <h2>Wähle ein Quiz</h2>
+      <p class="hinweis">Es werden immer 10 zufällig ausgewählte Fragen angezeigt. Am Ende siehst du, welche Antworten richtig waren.</p>
+      <div class="auswahl" id="quizauswahl"></div>
+    </section>
+
+    <!-- Fragen -->
+    <section id="fragen" class="ansicht" hidden>
+      <div class="leiste">
+        <button class="link" id="abbrechen" type="button">← Zur Auswahl</button>
+        <span id="quizname" class="quizname"></span>
+      </div>
+      <div class="fortschritt" aria-hidden="true"><div id="balken"></div></div>
+      <p id="zaehler" class="zaehler"></p>
+      <h2 id="fragetext" class="fragetext"></h2>
+      <div id="antworten" class="antworten" role="radiogroup"></div>
+      <div class="knoepfe">
+        <button id="zurueck" type="button" class="zweit">Zurück</button>
+        <button id="weiter" type="button" class="haupt" disabled>Weiter</button>
+      </div>
+    </section>
+
+    <!-- Auswertung -->
+    <section id="auswertung" class="ansicht" hidden>
+      <div class="ergebnis">
+        <div id="punkte" class="punkte"></div>
+        <p id="urteil" class="urteil"></p>
+      </div>
+      <div class="knoepfe oben">
+        <button id="nochmal" type="button" class="haupt">Neue 10 Fragen</button>
+        <button id="zurauswahl" type="button" class="zweit">Zur Auswahl</button>
+      </div>
+      <ol id="liste" class="liste"></ol>
+    </section>
+  </main>
+
+  <footer class="fuss">Grundlage: WB-FT SW (Fassung 10.10.2026), Hausaufgabe WKR (Stand 21.08.2026), Präsentation Kampfrichterausbildung 2026. Ohne Gewähr.</footer>
+
+  <script src="fragen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

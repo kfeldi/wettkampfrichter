@@ -1,0 +1,115 @@
+:root {
+  --blau: #0b4f8a;
+  --blau-dunkel: #083a66;
+  --blau-hell: #e8f1fa;
+  --text: #1c2733;
+  --grau: #5d6b79;
+  --rand: #d4dde6;
+  --gruen: #1f7a3d;
+  --gruen-hell: #e6f4ea;
+  --rot: #b3261e;
+  --rot-hell: #fbeaea;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: #f4f7fa;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.kopf {
+  background: linear-gradient(135deg, var(--blau-dunkel), var(--blau));
+  color: #fff;
+  padding: 18px 16px;
+}
+.kopf-inhalt { max-width: 760px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+.welle { font-size: 2.4rem; line-height: 1; opacity: .9; }
+.kopf h1 { margin: 0; font-size: 1.5rem; }
+.kopf p { margin: 0; opacity: .85; font-size: .95rem; }
+
+main { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+
+.ansicht { background: #fff; border: 1px solid var(--rand); border-radius: var(--radius); padding: 24px; }
+h2 { margin-top: 0; }
+.hinweis { color: var(--grau); margin-top: -4px; }
+
+.auswahl { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 20px; }
+.karte {
+  text-align: left; font: inherit; color: inherit; cursor: pointer;
+  background: var(--blau-hell); border: 2px solid transparent; border-radius: var(--radius);
+  padding: 20px; transition: border-color .15s, transform .15s;
+}
+.karte:hover, .karte:focus-visible { border-color: var(--blau); transform: translateY(-2px); outline: none; }
+.karte strong { display: block; font-size: 1.15rem; color: var(--blau-dunkel); margin-bottom: 6px; }
+.karte span { color: var(--grau); font-size: .95rem; }
+.karte em { display: block; margin-top: 10px; font-style: normal; font-size: .85rem; color: var(--blau); font-weight: 600; }
+
+.leiste { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.quizname { font-weight: 600; color: var(--blau); }
+.link { background: none; border: 0; color: var(--blau); font: inherit; cursor: pointer; padding: 0; }
+.link:hover { text-decoration: underline; }
+
+.fortschritt { height: 8px; background: var(--blau-hell); border-radius: 99px; overflow: hidden; }
+#balken { height: 100%; width: 0; background: var(--blau); transition: width .25s; }
+.zaehler { color: var(--grau); font-size: .9rem; margin: 10px 0 4px; }
+.fragetext { font-size: 1.25rem; margin: 0 0 18px; }
+
+.antworten { display: grid; gap: 10px; }
+.antwort {
+  display: flex; align-items: center; gap: 12px; text-align: left;
+  font: inherit; color: inherit; cursor: pointer;
+  background: #fff; border: 2px solid var(--rand); border-radius: 10px; padding: 14px 16px;
+  transition: border-color .15s, background .15s;
+}
+.antwort:hover { border-color: var(--blau); }
+.antwort .buchstabe {
+  flex: none; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: .9rem;
+  background: var(--blau-hell); color: var(--blau-dunkel);
+}
+.antwort[aria-checked="true"] { border-color: var(--blau); background: var(--blau-hell); }
+.antwort[aria-checked="true"] .buchstabe { background: var(--blau); color: #fff; }
+
+.knoepfe { display: flex; justify-content: space-between; gap: 10px; margin-top: 22px; }
+.knoepfe.oben { justify-content: center; margin: 0 0 24px; flex-wrap: wrap; }
+button.haupt, button.zweit { font: inherit; font-weight: 600; border-radius: 10px; padding: 12px 22px; cursor: pointer; border: 2px solid var(--blau); }
+button.haupt { background: var(--blau); color: #fff; }
+button.haupt:hover:not(:disabled) { background: var(--blau-dunkel); border-color: var(--blau-dunkel); }
+button.haupt:disabled { opacity: .45; cursor: not-allowed; }
+button.zweit { background: #fff; color: var(--blau); }
+button.zweit:hover { background: var(--blau-hell); }
+button.zweit[hidden] { display: none; }
+
+.ergebnis { text-align: center; margin-bottom: 18px; }
+.punkte { font-size: 2.6rem; font-weight: 800; color: var(--blau-dunkel); }
+.urteil { margin: 4px 0 0; color: var(--grau); font-size: 1.05rem; }
+
+.liste { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.eintrag { border: 1px solid var(--rand); border-left: 6px solid; border-radius: 10px; padding: 14px 16px; }
+.eintrag.richtig { border-left-color: var(--gruen); background: var(--gruen-hell); }
+.eintrag.falsch { border-left-color: var(--rot); background: var(--rot-hell); }
+.eintrag .kopfzeile { display: flex; gap: 8px; align-items: baseline; font-weight: 600; }
+.eintrag .symbol { flex: none; font-weight: 800; }
+.richtig .symbol { color: var(--gruen); }
+.falsch .symbol { color: var(--rot); }
+.eintrag p { margin: 6px 0 0; }
+.eintrag .deine { color: var(--text); }
+.eintrag .korrekt { color: var(--gruen); font-weight: 600; }
+.eintrag .erkl { color: var(--grau); font-size: .93rem; }
+.eintrag .quelle { color: var(--grau); font-size: .85rem; font-style: italic; }
+
+.fuss { text-align: center; color: var(--grau); font-size: .8rem; padding: 0 16px 24px; }
+
+@media (max-width: 520px) {
+  .ansicht { padding: 18px 14px; }
+  .fragetext { font-size: 1.1rem; }
+  .knoepfe button { flex: 1; }
+}
