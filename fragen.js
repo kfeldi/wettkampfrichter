@@ -1641,5 +1641,605 @@ const QUIZ_DATEN = {
         "quelle": "§ 133 (6a) WB-FT SW"
       }
     ]
+  },
+  "quiz3": {
+    "titel": "Quiz 3 Positionen & Aufgaben",
+    "beschreibung": "Wer macht was im Kampfgericht? Aufgaben, Anzahl und Besonderheiten der Positionen",
+    "fragen": [
+      {
+        "frage": "Welche Aufgabe gehört NICHT zum Schiedsrichter?",
+        "richtig": "Das Kommando „Auf die Plätze“ geben",
+        "falsch": [
+          "Sportler disqualifizieren",
+          "Abwesende Kampfrichter ersetzen",
+          "Ergebnisse zur Bekanntgabe freigeben"
+        ],
+        "erklaerung": "„Auf die Plätze“ gibt der Starter. Der Schiedsrichter übergibt ihm vorher mit ausgestrecktem Arm die Startabfolge.",
+        "quelle": "§ 106, § 125 (4, 5) WB-FT SW"
+      },
+      {
+        "frage": "Wer hat die uneingeschränkte Autorität und Kontrolle über alle Kampfrichter?",
+        "richtig": "Der Schiedsrichter",
+        "falsch": [
+          "Der Starter",
+          "Der Zeitnehmerobmann",
+          "Der Veranstalter"
+        ],
+        "erklaerung": "Der Schiedsrichter hat die uneingeschränkte Autorität und unterrichtet die Kampfrichter über alle Einzelheiten der Veranstaltung.",
+        "quelle": "§ 106 (2) WB-FT SW"
+      },
+      {
+        "frage": "Was darf der Schiedsrichter gegen Personen aussprechen, die die Veranstaltung erheblich stören?",
+        "richtig": "Ein Aufenthaltsverbot in der Wettkampfstätte für die Dauer der Veranstaltung",
+        "falsch": [
+          "Eine Geldstrafe",
+          "Eine Sperre für die ganze Saison",
+          "Nichts – dafür ist der Hausmeister zuständig"
+        ],
+        "erklaerung": "Gegen erhebliche Störer kann der Schiedsrichter ein Aufenthaltsverbot für die Dauer der Veranstaltung aussprechen.",
+        "quelle": "§ 106 (4) WB-FT SW"
+      },
+      {
+        "frage": "Was muss der Schiedsrichter gegen Schrittmacherdienste unternehmen?",
+        "richtig": "Sie unterbinden – nach vorheriger Verwarnung kann der Sportler disqualifiziert werden",
+        "falsch": [
+          "Nichts, das ist Sache der Trainer",
+          "Den Lauf sofort abbrechen",
+          "Den Trainer disqualifizieren"
+        ],
+        "erklaerung": "Der Schiedsrichter hat Schrittmacherdienste zu unterbinden; nach Verwarnung kann der Sportler disqualifiziert werden.",
+        "quelle": "§ 106 (7) WB-FT SW"
+      },
+      {
+        "frage": "Wie viele Schiedsrichter müssen bei „anderen“ Wettkampfveranstaltungen (keine Meisterschaft) mindestens eingesetzt werden?",
+        "richtig": "1",
+        "falsch": [
+          "2",
+          "3",
+          "Keiner"
+        ],
+        "erklaerung": "Bei Meisterschaften der DSV/LGr/LSV mindestens 2, bei allen anderen Veranstaltungen mindestens 1 Schiedsrichter.",
+        "quelle": "§ 105 (2, 3) WB-FT SW"
+      },
+      {
+        "frage": "Welcher Kampfrichter muss bei einem Abschnitt mit ausschließlich vereinfachten Wettkämpfen mindestens eingesetzt werden?",
+        "richtig": "Ein berechtigter Schiedsrichter – der Rest liegt in seinem Ermessen",
+        "falsch": [
+          "Das komplette Kampfgericht",
+          "Nur Zeitnehmer",
+          "Gar keiner"
+        ],
+        "erklaerung": "Bei vereinfachten Wettkämpfen muss lediglich ein berechtigter Schiedsrichter eingesetzt werden; er entscheidet über die weitere Besetzung.",
+        "quelle": "§ 143 (4) WB-FT SW"
+      },
+      {
+        "frage": "Wer unterschreibt zusammen mit dem Schiedsrichter das Protokolloriginal?",
+        "richtig": "Der Protokollführer",
+        "falsch": [
+          "Der Sprecher",
+          "Der Auswerter",
+          "Der Starter"
+        ],
+        "erklaerung": "Schiedsrichter und Protokollführer unterschreiben das Protokolloriginal mit Datum und Uhrzeit.",
+        "quelle": "§ 135 (10) WB-FT SW"
+      },
+      {
+        "frage": "Wer hat die Kontrolle über die Startabfolge, nachdem der Schiedsrichter sie übergeben hat?",
+        "richtig": "Der Starter – bis der Start vollzogen ist",
+        "falsch": [
+          "Der Schiedsrichter bleibt allein zuständig",
+          "Der Zeitnehmerobmann",
+          "Der Sprecher"
+        ],
+        "erklaerung": "Der Starter hat die Kontrolle über die Startabfolge, sobald der Schiedsrichter sie ihm übergeben hat, bis der Start vollzogen ist.",
+        "quelle": "§ 107 (2) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe hat der Starter, wenn ein Sportler den Start verzögert?",
+        "richtig": "Er meldet den Sportler dem Schiedsrichter",
+        "falsch": [
+          "Er disqualifiziert den Sportler selbst",
+          "Er startet trotzdem",
+          "Er schickt den Sportler vom Block"
+        ],
+        "erklaerung": "Der Starter meldet Sportler, die den Start verzögern oder Anweisungen nicht folgen, dem Schiedsrichter – nur dieser kann disqualifizieren.",
+        "quelle": "§ 107 (3) WB-FT SW"
+      },
+      {
+        "frage": "Wo steht der Starter?",
+        "richtig": "Dort, wo er unversperrte Sicht auf die Sportler hat und gut gehört wird",
+        "falsch": [
+          "Immer hinter Bahn 1",
+          "Auf der Wendeseite",
+          "Hinter den Zeitnehmern"
+        ],
+        "erklaerung": "Der Starter nimmt eine Position ein, von der er unversperrte Sicht hat und Kommando und Signal von Sportlern und Zeitnehmern gut wahrgenommen werden – in der Praxis meist seitlich an der Startseite.",
+        "quelle": "§ 107 (4) WB-FT SW"
+      },
+      {
+        "frage": "Welche zweite Funktion übernimmt der Starter bei „anderen“ Wettkampfveranstaltungen?",
+        "richtig": "Schwimmrichter",
+        "falsch": [
+          "Zielrichter",
+          "Sprecher",
+          "Auswerter"
+        ],
+        "erklaerung": "Mindestbesetzung bei anderen Veranstaltungen: 1 Starter (gleichzeitig Schwimmrichter).",
+        "quelle": "§ 105 (3) WB-FT SW"
+      },
+      {
+        "frage": "Wer entscheidet, ob ein Start einwandfrei war?",
+        "richtig": "Schiedsrichter und Starter",
+        "falsch": [
+          "Nur der Starter",
+          "Die Zeitnehmer",
+          "Die Schwimmrichter"
+        ],
+        "erklaerung": "Der Schiedsrichter und der Starter entscheiden, ob der Start einwandfrei ist.",
+        "quelle": "§ 125 (7) WB-FT SW"
+      },
+      {
+        "frage": "Ab welchem Alter ist die praktische Ausbildung zum Starter möglich?",
+        "richtig": "16 Jahre",
+        "falsch": [
+          "14 Jahre",
+          "18 Jahre",
+          "21 Jahre"
+        ],
+        "erklaerung": "Theoretische Starter-Ausbildung ab 14, praktische Ausbildung zum Starter ab 16 Jahren.",
+        "quelle": "Präsentation Kampfrichterausbildung"
+      },
+      {
+        "frage": "Wo sitzt der Zielrichter?",
+        "richtig": "In Verlängerung der Ziellinie",
+        "falsch": [
+          "Hinter dem Startblock seiner Bahn",
+          "An der Wendeseite",
+          "Am Tisch des Auswerters"
+        ],
+        "erklaerung": "Der Zielrichter soll in Verlängerung der Ziellinie sitzen, mit gutem, unversperrtem Überblick über Wettkampf und Ziellinie.",
+        "quelle": "§ 110 (1) WB-FT SW"
+      },
+      {
+        "frage": "Was hält der Zielrichter nach jedem Lauf schriftlich fest?",
+        "richtig": "Die Platzierung (Einlauf) der Sportler",
+        "falsch": [
+          "Die Zeiten der Sportler",
+          "Die Zwischenzeiten",
+          "Die Beanstandungen der Wenderichter"
+        ],
+        "erklaerung": "Der Zielrichter entscheidet unabhängig nach jedem Lauf über die Platzierung und berichtet schriftlich.",
+        "quelle": "§ 110 (2) WB-FT SW"
+      },
+      {
+        "frage": "Welche zusätzliche Aufgabe hat der Zielrichter bei Staffelwettkämpfen?",
+        "richtig": "Er prüft, ob der ablösende Sportler den Block noch berührt, wenn der ankommende anschlägt",
+        "falsch": [
+          "Er nimmt die Zwischenzeiten",
+          "Er kontrolliert die Staffelmeldung",
+          "Er zählt die Bahnen"
+        ],
+        "erklaerung": "Bei Staffeln stellt der Zielrichter fest, ob der Ablösende den Startblock (beim Rücken: die Startgriffe) noch berührt, wenn der Ankommende anschlägt.",
+        "quelle": "§ 110 (3) WB-FT SW"
+      },
+      {
+        "frage": "Wie viele Zielrichter müssen mindestens eingesetzt werden?",
+        "richtig": "3",
+        "falsch": [
+          "1",
+          "2",
+          "Einer je Bahn"
+        ],
+        "erklaerung": "Sowohl bei Meisterschaften als auch bei anderen Veranstaltungen: 3 Zielrichter.",
+        "quelle": "§ 105 (2, 3) WB-FT SW"
+      },
+      {
+        "frage": "Wodurch kann die Aufgabe der Zielrichter bei Deutschen Meisterschaften ersetzt werden?",
+        "richtig": "Durch Videotechnik",
+        "falsch": [
+          "Durch die Zeitnehmer",
+          "Durch den Sprecher",
+          "Gar nicht"
+        ],
+        "erklaerung": "Bei Deutschen Meisterschaften kann die Aufgabe der Zielrichter durch Videotechnik übernommen werden.",
+        "quelle": "§ 110 (5) WB-FT SW"
+      },
+      {
+        "frage": "Welcher Kampfrichter muss nicht nur bei Beanstandungen, sondern bei JEDEM Lauf einen Kampfrichterzettel ausfüllen?",
+        "richtig": "Der Zielrichter",
+        "falsch": [
+          "Der Wenderichter",
+          "Der Schwimmrichter",
+          "Der Starter"
+        ],
+        "erklaerung": "Kampfrichterzettel sind bei Beanstandungen auszufüllen – und von den Zielrichtern bei jedem Lauf (Einlauf).",
+        "quelle": "Präsentation Kampfrichterausbildung"
+      },
+      {
+        "frage": "Welche Aufgabe hat der Zeitnehmerobmann?",
+        "richtig": "Er kontrolliert die Einteilung der Zeitnehmer und weist den Reservezeitnehmern ihre Position zu",
+        "falsch": [
+          "Er nimmt die Zeit auf Bahn 1",
+          "Er gibt das Startsignal",
+          "Er erstellt das Protokoll"
+        ],
+        "erklaerung": "Der ZNO kontrolliert die Einteilung der Zeitnehmer auf die Bahnen und weist den Reservezeitnehmern ihre Position zu.",
+        "quelle": "§ 111 (1) WB-FT SW"
+      },
+      {
+        "frage": "Welche Funktion darf der Zeitnehmerobmann gleichzeitig ausüben?",
+        "richtig": "Reservezeitnehmer",
+        "falsch": [
+          "Zielrichter",
+          "Starter",
+          "Schiedsrichter"
+        ],
+        "erklaerung": "Der ZNO darf gleichzeitig als Reservezeitnehmer tätig sein – bei anderen Veranstaltungen ist das sogar die Regel.",
+        "quelle": "§ 111 (2), § 105 (3) WB-FT SW"
+      },
+      {
+        "frage": "Wer kontrolliert in der Kampfrichtersitzung die Stoppuhren?",
+        "richtig": "Der Zeitnehmerobmann",
+        "falsch": [
+          "Der Schiedsrichter",
+          "Der Auswerter",
+          "Der Starter"
+        ],
+        "erklaerung": "Die Uhrenkontrolle in der Kampfrichtersitzung erfolgt durch den ZNO.",
+        "quelle": "Präsentation Kampfrichterausbildung"
+      },
+      {
+        "frage": "Wann übernimmt der Reservezeitnehmer die Zeitnahme auf einer Bahn?",
+        "richtig": "Wenn die Uhr eines Zeitnehmers vor oder während des Wettkampfes ausfällt",
+        "falsch": [
+          "Bei jedem dritten Lauf",
+          "Wenn der Zeitnehmer eine Pause möchte",
+          "Nur bei Staffeln"
+        ],
+        "erklaerung": "Reservezeitnehmer übernehmen die Funktion eines Zeitnehmers, wenn dessen Uhr vor oder während des Wettkampfes ausfällt.",
+        "quelle": "§ 112 (1) WB-FT SW"
+      },
+      {
+        "frage": "Wie viele Zeitnehmer werden mindestens eingesetzt?",
+        "richtig": "Einer je Bahn",
+        "falsch": [
+          "Drei je Bahn",
+          "Einer für je zwei Bahnen",
+          "Insgesamt drei"
+        ],
+        "erklaerung": "Mindestbesetzung: 1 Zeitnehmer je Bahn (plus ZNO und Reservezeitnehmer).",
+        "quelle": "§ 105 (2, 3) WB-FT SW"
+      },
+      {
+        "frage": "Wann startet der Zeitnehmer seine Uhr?",
+        "richtig": "Beim Startzeichen",
+        "falsch": [
+          "Beim Kommando „Auf die Plätze“",
+          "Beim langen Pfiff",
+          "Wenn der Schwimmer eintaucht"
+        ],
+        "erklaerung": "Der Zeitnehmer setzt seine Uhr beim Startzeichen in Gang und hält sie an, wenn der Sportler den Wettkampf beendet hat.",
+        "quelle": "§ 112 (2) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe hat der Zeitnehmer bei Staffelwettkämpfen zusätzlich?",
+        "richtig": "Die angegebene Startreihenfolge kontrollieren und Zwischenzeiten registrieren",
+        "falsch": [
+          "Die Ablösung am Block bewerten",
+          "Die Staffel beim Sprecher anmelden",
+          "Nichts zusätzlich"
+        ],
+        "erklaerung": "In Staffeln kontrolliert der Zeitnehmer die angegebene Startreihenfolge und registriert die Zwischenzeiten.",
+        "quelle": "§ 112 (2) WB-FT SW"
+      },
+      {
+        "frage": "Welche Funktion erfüllt der Zeitnehmer auf seiner Bahn gleichzeitig?",
+        "richtig": "Die des Wenderichters",
+        "falsch": [
+          "Die des Zielrichters",
+          "Die des Starters",
+          "Die des Schwimmrichters"
+        ],
+        "erklaerung": "Der Zeitnehmer hat auf seiner Bahn gleichzeitig die Aufgabe des Wenderichters (an der Start-/Zielseite).",
+        "quelle": "§ 112 (4) WB-FT SW"
+      },
+      {
+        "frage": "Bis wann achtet der Zeitnehmer nach dem Start auf die Einhaltung der Regeln – beim Brustschwimmen?",
+        "richtig": "Bis zur Beendigung des zweiten Armzuges",
+        "falsch": [
+          "Bis zur Beendigung des ersten Armzuges",
+          "Bis zur 15-m-Marke",
+          "Bis zur ersten Wende"
+        ],
+        "erklaerung": "Allgemein bis zum Ende des ersten Armzuges, beim Brustschwimmen bis zum Ende des zweiten Armzuges nach dem Start.",
+        "quelle": "§ 112 (4) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe gehört NICHT zum Zeitnehmer?",
+        "richtig": "Die Platzierung der Sportler festlegen",
+        "falsch": [
+          "Bei 400–1500 m Freistil akustische Zeichen geben",
+          "Die Rückenstarthilfe ein- und ausbauen",
+          "Auf Verlangen sein Messergebnis vorzeigen"
+        ],
+        "erklaerung": "Die Platzierung entscheiden die Zielrichter, die endgültige Reihenfolge legt der Auswerter fest.",
+        "quelle": "§ 110, § 112, § 116 WB-FT SW"
+      },
+      {
+        "frage": "Wer darf vom Zeitnehmer verlangen, das Ergebnis seiner Zeitmessung vorzuzeigen?",
+        "richtig": "Zeitnehmerobmann oder Schiedsrichter",
+        "falsch": [
+          "Jeder Trainer",
+          "Der Sprecher",
+          "Der Schwimmer"
+        ],
+        "erklaerung": "Auf Verlangen des Zeitnehmerobmannes oder des Schiedsrichters hat der Zeitnehmer sein Ergebnis vorzuzeigen.",
+        "quelle": "§ 112 (3) WB-FT SW"
+      },
+      {
+        "frage": "Was muss der Zeitnehmer nach jedem Rückenstart mit der Rückenstarthilfe tun?",
+        "richtig": "Sie auf Position Null (0) setzen",
+        "falsch": [
+          "Sie abbauen",
+          "Sie dem Schwimmer geben",
+          "Nichts"
+        ],
+        "erklaerung": "Nach dem Einbau und nach jedem Start muss die Rückenstarthilfe auf Position Null gesetzt werden.",
+        "quelle": "§ 112 (7) WB-FT SW"
+      },
+      {
+        "frage": "Ab welchem Alter kann man als Zeitnehmer eingesetzt werden?",
+        "richtig": "14 Jahre",
+        "falsch": [
+          "12 Jahre",
+          "16 Jahre",
+          "18 Jahre"
+        ],
+        "erklaerung": "Wettkampfrichter wie Zeitnehmer, Wenderichter, Zielrichter und Schwimmrichter: ab 14 Jahren.",
+        "quelle": "Präsentation Kampfrichterausbildung"
+      },
+      {
+        "frage": "Wie viele Schwimmrichter sind bei Meisterschaften einzusetzen?",
+        "richtig": "2 – einer für jede Längsseite",
+        "falsch": [
+          "1",
+          "Einer je Bahn",
+          "4"
+        ],
+        "erklaerung": "Für jede Längsseite des Beckens ist ein Schwimmrichter einzuteilen – bei Meisterschaften also 2.",
+        "quelle": "§ 113 (1), § 105 (2) WB-FT SW"
+      },
+      {
+        "frage": "Worauf achtet der Schwimmrichter in erster Linie?",
+        "richtig": "Dass die Regeln der Schwimmart während der Schwimmstrecke eingehalten werden",
+        "falsch": [
+          "Auf die Zeiten",
+          "Auf die Platzierung",
+          "Auf die Staffelmeldungen"
+        ],
+        "erklaerung": "Der Schwimmrichter achtet darauf, dass die für die Schwimmart vorgeschriebenen Regeln während der Schwimmstrecke eingehalten werden.",
+        "quelle": "§ 113 (2) WB-FT SW"
+      },
+      {
+        "frage": "Was beobachtet der Schwimmrichter zusätzlich zur Schwimmstrecke?",
+        "richtig": "Wenden und Zielanschlag – zur Unterstützung von Wenderichtern und Zeitnehmern",
+        "falsch": [
+          "Die Uhren der Zeitnehmer",
+          "Das Publikum",
+          "Den Einlauf für die Platzierung"
+        ],
+        "erklaerung": "Der Schwimmrichter beobachtet zusätzlich die Wenden an Wenden- und Zielseite sowie den Zielanschlag.",
+        "quelle": "§ 113 (3) WB-FT SW"
+      },
+      {
+        "frage": "Welcher Kampfrichter bedient die Fehlstartleine?",
+        "richtig": "Einer der Schwimmrichter",
+        "falsch": [
+          "Der Starter",
+          "Ein Wenderichter",
+          "Der Zeitnehmerobmann"
+        ],
+        "erklaerung": "Einem der Schwimmrichter obliegt die Bedienung der Fehlstartleine.",
+        "quelle": "§ 113 (1) WB-FT SW"
+      },
+      {
+        "frage": "Wer übernimmt bei Läufen von Schwimmern mit Behinderung die Aufgabe des Schwimmrichters?",
+        "richtig": "Der Schiedsrichter",
+        "falsch": [
+          "Der Starter",
+          "Ein Zeitnehmer",
+          "Der Wenderichterobmann"
+        ],
+        "erklaerung": "Der Schiedsrichter nimmt während dieser Läufe die Aufgabe des Schwimmrichters wahr.",
+        "quelle": "Präsentation Kampfrichterausbildung"
+      },
+      {
+        "frage": "Welche Aufgabe hat der Wenderichterobmann?",
+        "richtig": "Er weist jedem Wenderichter seinen Platz und seine Aufgabe zu",
+        "falsch": [
+          "Er gibt das Startsignal an der Wendeseite",
+          "Er nimmt die Zwischenzeiten",
+          "Er bedient die Fehlstartleine"
+        ],
+        "erklaerung": "Der WRO weist jedem Wenderichter Platz und Aufgabe zu und darf gleichzeitig als Wenderichter tätig sein.",
+        "quelle": "§ 114 WB-FT SW"
+      },
+      {
+        "frage": "Wie viele Wenderichter sind mindestens einzusetzen?",
+        "richtig": "Einer für je zwei Bahnen",
+        "falsch": [
+          "Einer je Bahn",
+          "Zwei insgesamt",
+          "Einer für vier Bahnen"
+        ],
+        "erklaerung": "Es ist 1 Wenderichter für je zwei Bahnen einzusetzen – bei 6 Bahnen also 3.",
+        "quelle": "§ 105 (2, 3) WB-FT SW"
+      },
+      {
+        "frage": "Wann beginnt der Aufgabenbereich des Wenderichters?",
+        "richtig": "Mit dem Beginn des letzten Armzugs vor der Wende",
+        "falsch": [
+          "5 m vor der Wand",
+          "Mit dem Anschlag an der Wand",
+          "Nach der 15-m-Marke"
+        ],
+        "erklaerung": "Sein Aufgabenbereich beginnt mit dem letzten Armzug vor der Wende und endet mit dem ersten (Brust: zweiten) Armzug danach.",
+        "quelle": "§ 115 (1) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe gehört NICHT zum Wenderichter?",
+        "richtig": "Die Zwischenzeiten nach je 100 m stoppen",
+        "falsch": [
+          "Die Wendenausführung überwachen",
+          "Bei 400–1500 m Freistil Bahnenzähltafeln zeigen",
+          "Die Rückenstarthilfe auf der Wendeseite einbauen"
+        ],
+        "erklaerung": "Zwischenzeiten nimmt der Zeitnehmer. Der Wenderichter überwacht die Wenden, zeigt Bahnenzähltafeln und betreut die Rückenstarthilfe an der Wendeseite.",
+        "quelle": "§ 112, § 115 WB-FT SW"
+      },
+      {
+        "frage": "Was gilt für den Wenderichter, wenn ein Rennen von der Wendeseite aus gestartet wird (z. B. 50 m auf der 50-m-Bahn)?",
+        "richtig": "Er achtet wie ein Zeitnehmer auf den Start bis zum ersten Armzug (Brust: zweiten)",
+        "falsch": [
+          "Er hat in diesem Lauf frei",
+          "Er übernimmt die Zeitnahme",
+          "Er gibt das Startsignal"
+        ],
+        "erklaerung": "Erfolgt der Start von der Wendeseite, gilt für den Wenderichter § 112 (4) Satz 2 analog – er überwacht den Start.",
+        "quelle": "§ 115 (1) WB-FT SW"
+      },
+      {
+        "frage": "Bei welchen Strecken zeigt der Wenderichter Bahnenzähltafeln?",
+        "richtig": "Bei 400, 800 und 1500 m Freistil",
+        "falsch": [
+          "Bei allen Strecken ab 200 m",
+          "Nur bei Lagen",
+          "Nur bei Staffeln"
+        ],
+        "erklaerung": "Bei Freistil-Einzelwettkämpfen über 400, 800 und 1500 m informiert der Wenderichter über die noch zu schwimmenden Bahnen.",
+        "quelle": "§ 115 (2) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe hat der Auswerter beim Einsatz einer automatischen Zeitmessanlage?",
+        "richtig": "Er kontrolliert die Anlage und die Ergebnisse anhand der Back-up-Zeiten und der Zielrichter",
+        "falsch": [
+          "Er drückt den Startknopf",
+          "Er hängt die Ergebnisse aus",
+          "Er gibt die Ergebnisse durch"
+        ],
+        "erklaerung": "Der Auswerter kontrolliert die Anlage und ihre Ergebnisse anhand der Back-up-Zeiten und der Zielrichter-Platzierung und entscheidet, ob die Zeiten fehlerfrei sind.",
+        "quelle": "§ 116 (1, 2) WB-FT SW"
+      },
+      {
+        "frage": "Was prüft der Auswerter bei Handzeitnahme?",
+        "richtig": "Ob die Reihenfolge des Einlaufs (Zielrichter) mit den gemessenen Zeiten übereinstimmt",
+        "falsch": [
+          "Ob die Uhren richtig gehen",
+          "Ob alle Schwimmer gemeldet waren",
+          "Ob die Wassertemperatur stimmt"
+        ],
+        "erklaerung": "Anhand der Zielrichterunterlagen und Startkarten prüft er, ob Einlauf und Zeiten übereinstimmen; sonst legt er die Zeiten nach § 134 fest.",
+        "quelle": "§ 116 (4–6) WB-FT SW"
+      },
+      {
+        "frage": "An wen übergibt der Auswerter nach der Auswertung die Unterlagen?",
+        "richtig": "An den Protokollführer",
+        "falsch": [
+          "An den Sprecher",
+          "An den Schiedsrichter",
+          "An die Vereine"
+        ],
+        "erklaerung": "Der Auswerter übergibt nach der Auswertung die Unterlagen dem Protokollführer.",
+        "quelle": "§ 116 (7) WB-FT SW"
+      },
+      {
+        "frage": "Was muss der Protokollführer vor der Veröffentlichung der Ergebnisse tun?",
+        "richtig": "Sie durch Abzeichnung des Schiedsrichters bestätigen lassen",
+        "falsch": [
+          "Sie dem Sprecher vorlesen",
+          "Sie per E-Mail an alle Vereine schicken",
+          "Nichts"
+        ],
+        "erklaerung": "Der Protokollführer muss die Ergebnisse vor der Veröffentlichung durch Abzeichnung des Schiedsrichters bestätigen lassen.",
+        "quelle": "§ 117 (1) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe gehört NICHT zum Protokollführer?",
+        "richtig": "Die amtlichen Zeiten bei Widersprüchen festlegen",
+        "falsch": [
+          "Das Protokoll erstellen",
+          "Die Ergebnisse auf Rekorde prüfen",
+          "Die Einteilung der Zwischen- und Endläufe festlegen"
+        ],
+        "erklaerung": "Amtliche Zeiten legt bei Widersprüchen der Auswerter fest. Der Protokollführer erstellt das Protokoll, prüft auf Rekorde und legt die Laufeinteilung für Zwischen-/Endläufe fest.",
+        "quelle": "§ 116, § 117 WB-FT SW"
+      },
+      {
+        "frage": "Wer erstellt bei einem Rekord die Rekordanmeldung?",
+        "richtig": "Der Protokollführer – der Schiedsrichter unterschreibt",
+        "falsch": [
+          "Der Schwimmer selbst",
+          "Der Sprecher",
+          "Der Zeitnehmer der Bahn"
+        ],
+        "erklaerung": "Bei Rekorden erstellt der Protokollführer die Rekordanmeldung und gibt sie dem Schiedsrichter zur Unterschrift.",
+        "quelle": "§ 117 (4) WB-FT SW"
+      },
+      {
+        "frage": "Muss der Sprecher ein ausgebildeter Kampfrichter sein?",
+        "richtig": "Nein",
+        "falsch": [
+          "Ja",
+          "Ja, mindestens Schiedsrichter",
+          "Nur bei Meisterschaften"
+        ],
+        "erklaerung": "Der Sprecher arbeitet auf Weisung von Schiedsrichter, Veranstalter und/oder Ausrichter – er muss kein Kampfrichter sein.",
+        "quelle": "§ 118 (1) WB-FT SW"
+      },
+      {
+        "frage": "Welche Aufgabe gehört NICHT zum Sprecher?",
+        "richtig": "Ergebnisse vor der Freigabe durch den Schiedsrichter verkünden",
+        "falsch": [
+          "Sportler rechtzeitig zu ihren Wettkämpfen aufrufen",
+          "Disqualifikationen mit Grund bekannt geben",
+          "Über Siegerehrungen informieren"
+        ],
+        "erklaerung": "Ergebnisse dürfen grundsätzlich erst nach Freigabe durch den Schiedsrichter bekannt gegeben werden.",
+        "quelle": "§ 118, § 136 (1) WB-FT SW"
+      },
+      {
+        "frage": "Was muss der Sprecher bei der Bekanntgabe einer Disqualifikation zusätzlich tun?",
+        "richtig": "Die Uhrzeit der Bekanntgabe in den Wettkampfunterlagen vermerken",
+        "falsch": [
+          "Den Trainer persönlich informieren",
+          "Den Schwimmer ausrufen lassen",
+          "Nichts weiter"
+        ],
+        "erklaerung": "Die Uhrzeit der Bekanntgabe wird vermerkt – mit ihr beginnt die Einspruchsfrist von 30 Minuten.",
+        "quelle": "§ 131 (15) WB-FT SW"
+      },
+      {
+        "frage": "Was gilt allgemein für alle Kampfrichter bei ihren Entscheidungen?",
+        "richtig": "Sie treffen sie selbstständig und unabhängig voneinander",
+        "falsch": [
+          "Sie stimmen sich vorher untereinander ab",
+          "Sie folgen der Mehrheit",
+          "Sie fragen den Trainer"
+        ],
+        "erklaerung": "Kampfrichter müssen ihre Entscheidungen selbstständig und unabhängig voneinander treffen.",
+        "quelle": "§ 105 (1) WB-FT SW"
+      },
+      {
+        "frage": "Darf einem Kampfrichter mehr als eine Funktion übertragen werden?",
+        "richtig": "Grundsätzlich ja – soweit die WB nichts anderes regeln",
+        "falsch": [
+          "Nein, nie",
+          "Nur dem Schiedsrichter",
+          "Nur bei Meisterschaften"
+        ],
+        "erklaerung": "Kampfrichtern kann grundsätzlich eine weitere Funktion übertragen werden – Ausnahme z. B.: Zielrichter nicht gleichzeitig Zeitnehmer.",
+        "quelle": "§ 105 (4), § 110 (4) WB-FT SW"
+      }
+    ]
   }
 };

@@ -113,3 +113,79 @@ button.zweit[hidden] { display: none; }
   .fragetext { font-size: 1.1rem; }
   .knoepfe button { flex: 1; }
 }
+
+/* ---------- Startseite: Link-Karte ---------- */
+a.karte { display: block; text-decoration: none; }
+.karte.extra { background: #fff7e6; }
+.karte.extra strong { color: #8a5a00; }
+.karte.extra em { color: #8a5a00; }
+
+/* ---------- Beckenansicht ---------- */
+main.breit, .kopf-inhalt.breit { max-width: 1040px; }
+.abstand { margin-top: 20px; }
+a.link { text-decoration: none; }
+a.link:hover { text-decoration: underline; }
+
+.umschalter { display: inline-flex; border: 2px solid var(--blau); border-radius: 10px; overflow: hidden; }
+.umschalter button { font: inherit; font-size: .9rem; font-weight: 600; border: 0; background: #fff; color: var(--blau); padding: 8px 14px; cursor: pointer; }
+.umschalter button.aktiv { background: var(--blau); color: #fff; }
+
+.ablauf { display: flex; gap: 14px; align-items: stretch; flex-wrap: wrap; margin: 14px 0; }
+.ablauf-knoepfe { display: flex; gap: 8px; align-items: flex-start; }
+.ablauf-knoepfe button { padding: 10px 16px; }
+.schritt { flex: 1; min-width: 260px; background: var(--blau-hell); border-radius: 10px; padding: 10px 14px; font-weight: 500; display: flex; align-items: center; min-height: 76px; }
+
+.becken-rahmen { border: 1px solid var(--rand); border-radius: var(--radius); overflow: hidden; }
+#becken { display: block; width: 100%; height: auto; font-family: inherit; }
+.punkt { cursor: pointer; outline: none; }
+.punkt .kern { transition: r .15s; }
+.punkt:hover .kern, .punkt:focus-visible .kern { stroke: #1c2733; }
+.punkt.aktiv .kern { stroke: #1c2733; stroke-width: 4; }
+.punkt .puls { transform-box: fill-box; transform-origin: center; }
+.punkt.dran .puls { animation: puls 1s ease-out infinite; }
+.punkt.dran .kern { stroke: #1c2733; stroke-width: 4; }
+@keyframes puls { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(2.3); } }
+#fehlstartleine.blink { stroke: #e74c3c; stroke-width: 4; }
+
+.legende { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 0; }
+.leg { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .85rem; background: none; border: 0; padding: 2px 0; cursor: pointer; color: var(--text); }
+.leg:hover span:last-child { text-decoration: underline; }
+.leg-punkt { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+
+.steckbrief { position: relative; margin-top: 16px; border: 2px solid var(--blau); border-radius: var(--radius); padding: 16px 18px; background: #fff; }
+.sb-zu { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--grau); }
+.sb-kopf { display: flex; align-items: center; gap: 10px; }
+.sb-kopf h3 { margin: 0; font-size: 1.2rem; }
+.sb-punkt { display: inline-grid; place-items: center; min-width: 40px; height: 40px; padding: 0 6px; border-radius: 20px; color: #fff; font-weight: 800; font-size: .8rem; }
+.sb-punkt.klein { min-width: 30px; height: 22px; font-size: .68rem; border-radius: 11px; vertical-align: middle; }
+.steckbrief dl, .karte-rolle dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 12px 0 8px; }
+dt { font-weight: 700; color: var(--grau); }
+dd { margin: 0; }
+.steckbrief ul, .karte-rolle ul { margin: 6px 0; padding-left: 20px; }
+.steckbrief li, .karte-rolle li { margin: 3px 0; }
+.sb-hinweis { background: #fff7e6; border-radius: 8px; padding: 6px 10px; margin: 8px 0 0; font-size: .93rem; }
+.sb-quelle { color: var(--grau); font-size: .85rem; font-style: italic; margin: 8px 0 0; }
+.sb-bahn { font-weight: 600; color: var(--blau); margin: 8px 0 0; }
+
+.tabelle-rahmen { overflow-x: auto; }
+.uebersicht { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.uebersicht th, .uebersicht td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rand); vertical-align: top; }
+.uebersicht th { background: var(--blau-hell); }
+.uebersicht td:first-child { white-space: nowrap; font-weight: 600; }
+.karten { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 20px; }
+.karte-rolle { border: 1px solid var(--rand); border-radius: var(--radius); padding: 14px 16px; }
+
+.wischen { display: none; }
+@media (max-width: 760px) {
+  .becken-rahmen { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  #becken { width: 760px; max-width: none; }
+  .wischen { display: block; font-size: .8rem; color: var(--grau); text-align: center; margin: 4px 0 0; }
+}
+@media (max-width: 640px) {
+  .uebersicht th:last-child, .uebersicht td:last-child { display: none; }
+  .uebersicht td:first-child { white-space: normal; }
+}
+@media (max-width: 520px) {
+  .umschalter button { padding: 7px 9px; font-size: .8rem; }
+  .steckbrief dl, .karte-rolle dl { grid-template-columns: 1fr; }
+}

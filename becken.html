@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampfgericht am Becken – Kampfrichter-Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf">
+    <div class="kopf-inhalt breit">
+      <span class="welle" aria-hidden="true">≋</span>
+      <div>
+        <h1>Kampfgericht am Becken</h1>
+        <p>Wer steht wo – und wer macht was?</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="breit">
+    <section class="ansicht">
+      <div class="leiste">
+        <a class="link" href="index.html">← Zur Startseite</a>
+        <div class="umschalter" role="group" aria-label="Art der Veranstaltung">
+          <button type="button" data-modus="A" class="aktiv">Anderer Wettkampf</button>
+          <button type="button" data-modus="M">Meisterschaft</button>
+        </div>
+      </div>
+      <p class="hinweis">25-m-Becken mit 6 Bahnen von oben. Klicke auf einen Punkt, um zu sehen, wer das ist und welche Aufgaben die Person hat. Mit „Start abspielen“ läuft ein 50-m-Rennen ab und du siehst, wer wann dran ist.</p>
+
+      <div class="ablauf">
+        <div class="ablauf-knoepfe">
+          <button type="button" id="abspielen" class="haupt">▶ Start abspielen</button>
+          <button type="button" id="ruecksetzen" class="zweit">↺ Zurücksetzen</button>
+        </div>
+        <div id="schritt" class="schritt" aria-live="polite">Bereit. Drücke „Start abspielen“.</div>
+      </div>
+
+      <div class="becken-rahmen">
+        <svg id="becken" viewBox="0 0 1000 700" role="img" aria-label="Schwimmbecken von oben mit den Positionen des Kampfgerichts"></svg>
+      </div>
+      <p class="wischen">← Becken zur Seite wischen →</p>
+
+      <div class="legende" id="legende"></div>
+
+      <div id="steckbrief" class="steckbrief" hidden></div>
+    </section>
+
+    <section class="ansicht abstand">
+      <h2>Alle Positionen im Überblick</h2>
+      <p class="hinweis">Mindestbesetzung nach § 105 WB-FT SW. „Übliche Aufstellung“ heißt: Die WB schreiben den Platz nicht genau vor, so wird es in der Praxis meist gemacht.</p>
+      <div class="tabelle-rahmen">
+        <table class="uebersicht">
+          <thead>
+            <tr><th>Position</th><th>Anzahl<br><small>Meisterschaft</small></th><th>Anzahl<br><small>anderer WK</small></th><th>Wo?</th></tr>
+          </thead>
+          <tbody id="tabelle"></tbody>
+        </table>
+      </div>
+      <div id="karten" class="karten"></div>
+    </section>
+  </main>
+
+  <footer class="fuss">Grundlage: WB-FT SW (Fassung 10.10.2026), Hausaufgabe WKR, Präsentation Kampfrichterausbildung 2026. Ohne Gewähr.</footer>
+
+  <script src="becken.js"></script>
+</body>
+</html>

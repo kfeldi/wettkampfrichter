@@ -1,9 +1,11 @@
 # Kampfrichter-Quiz Schwimmen
 
-Zwei Quizze zur Wettkampfrichter-Ausbildung:
+Drei Quizze zur Wettkampfrichter-Ausbildung und eine interaktive Beckenansicht:
 
 - **Quiz 1 Hausaufgaben**: 55 Fragen zur Hausaufgabe WKR und zum Kreuzworträtsel
 - **Quiz 2 allgemeine Bestimmung**: 93 Fragen zu WB-FT SW, Präsentation und TV-Jahn-Quiz
+- **Quiz 3 Positionen & Aufgaben**: 54 Fragen zu den Positionen im Kampfgericht
+- **Kampfgericht am Becken** (`becken.html`): Becken von oben mit allen Positionen, Steckbriefen und dem Ablauf eines Rennens
 
 Pro Runde werden 10 zufällige Fragen mit gemischten Antworten gezeigt. Am Ende gibt es eine Auswertung mit richtiger Antwort, Erklärung und Quelle.
 
@@ -15,6 +17,8 @@ Pro Runde werden 10 zufällige Fragen mit gemischten Antworten gezeigt. Am Ende 
 | `style.css` | Gestaltung |
 | `app.js` | Quiz-Logik |
 | `fragen.js` | **Alle Fragen** – hier werden Fragen ergänzt oder geändert |
+| `becken.html` | Seite „Kampfgericht am Becken“ |
+| `becken.js` | Beckenansicht, Steckbriefe der Positionen und Ablauf-Animation |
 
 ## Veröffentlichen mit GitHub Pages
 

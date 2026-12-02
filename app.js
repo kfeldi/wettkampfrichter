@@ -41,6 +41,11 @@
       b.addEventListener("click", () => starte(schluessel));
       box.appendChild(b);
     });
+    const a = document.createElement("a");
+    a.className = "karte extra";
+    a.href = "becken.html";
+    a.innerHTML = "<strong>Kampfgericht am Becken</strong><span>Interaktives Becken von oben: Wer steht wo und welche Aufgaben hat er? Mit Ablauf eines Rennens.</span><em>Übersicht öffnen →</em>";
+    box.appendChild(a);
   }
 
   // ---------- Quiz ----------
